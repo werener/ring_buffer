@@ -32,16 +32,16 @@ typedef struct {
 /**
  * @brief Initializes a new ring buffer.
  *
- * @param rbuf Pointer to a provided memory for, into which the created buffer
+ * @param rbuf Pointer to a provided memory, into which the created buffer
  * will be written.
- * @param backing_memory Pointer to a provided memory for undelying buffer of
+ * @param backing_memory Pointer to a provided memory for the undelying buffer of
  * the ring buffer.
  * @param capacity Maximum amount of elements that can be stored in the backing
  * memory.
  * @param item_size Size of a single element in bytes.
  * @return `true` on success, `false` on failure.
  *
- * @note The total count of the buffer is capped at `MAX_ALLOWED_SIZE_BYTES`.
+ * @note The total count of elements in a buffer is capped at `MAX_ALLOWED_SIZE_BYTES`.
  * Underlying buffer is owned by the user.
  */
 bool rbuf_init(rbuf_t *rbuf, void *restrict backing_memory, size_t capacity, size_t item_size);
