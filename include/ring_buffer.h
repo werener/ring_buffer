@@ -32,7 +32,7 @@ typedef struct {
 /**
  * @brief Initializes a new ring buffer.
  *
- * @param rbuf Pointer to a provided memory, into which the created buffer will be written.
+ * @param rbuf Pointer to a provided memory, into which the created buffer will be initialized.
  * @param backing_memory Pointer to a provided memory for the undelying buffer of the ring buffer.
  * @param capacity Maximum amount of elements that can be stored in the backing memory.
  * @param item_size Size of a single element in bytes.
