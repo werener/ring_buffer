@@ -32,12 +32,9 @@ typedef struct {
 /**
  * @brief Initializes a new ring buffer.
  *
- * @param rbuf Pointer to a provided memory, into which the created buffer
- * will be written.
- * @param backing_memory Pointer to a provided memory for the undelying buffer of
- * the ring buffer.
- * @param capacity Maximum amount of elements that can be stored in the backing
- * memory.
+ * @param rbuf Pointer to a provided memory, into which the created buffer will be written.
+ * @param backing_memory Pointer to a provided memory for the undelying buffer of the ring buffer.
+ * @param capacity Maximum amount of elements that can be stored in the backing memory.
  * @param item_size Size of a single element in bytes.
  * @return `true` on success, `false` on failure.
  *
@@ -59,8 +56,7 @@ void rbuf_deinit(rbuf_t *rbuf);
  *
  * @param capacity Maximum amount of elements that can be stored.
  * @param item_size Size of a single element in bytes.
- * @return The created ring buffer. On failure, returns a ring buffer with zero
- * `capacity` and `item_size`.
+ * @return The created ring buffer. On failure, returns a ring buffer with zero `capacity` and `item_size`.
  *
  * @note The total size of the buffer is capped at `MAX_ALLOWED_SIZE_BYTES`.
  * Underlying buffer is allocated on the heap.
@@ -119,8 +115,7 @@ const void *rbuf_peek_tail(const rbuf_t *rbuf);
 const void *rbuf_peek_head(const rbuf_t *rbuf);
 
 /**
- * @brief Copies the newest (back) element in the ring buffer to the provided
- * address.
+ * @brief Copies the newest (back) element in the ring buffer to the provided address.
  *
  * @param rbuf The target buffer.
  * @param dest The address, to which the element will be written.
@@ -131,8 +126,7 @@ const void *rbuf_peek_head(const rbuf_t *rbuf);
 bool rbuf_copy_tail(const rbuf_t *rbuf, void *restrict dest);
 
 /**
- * @brief Copies the oldest (front) element in the ring buffer to the provided
- * address.
+ * @brief Copies the oldest (front) element in the ring buffer to the provided address.
  *
  * @param rbuf The target buffer.
  * @param dest The address, to which the element will be written.
